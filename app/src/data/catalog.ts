@@ -46,22 +46,22 @@ const fromDrops: Product[] = DROPS.map((d) => ({
 const extras: Product[] = [
   {
     id: 'jordan-3-low', brand: 'JORDAN', name: 'AIR JORDAN 3 LOW', price: 749, was: null,
-    img: '/img/catalogo/jordan-3-low.webp', tilt: 8, tone: ['#4a4552', '#151418'],
+    img: `${import.meta.env.BASE_URL}img/catalogo/jordan-3-low.webp`, tilt: 8, tone: ['#4a4552', '#151418'],
     laces: [['Crema', '#efe6d2'], ['Gris', '#8a8a8a'], ['Morado', '#4b2a6b']], gender: 'hombre', tag: 'Nuevo',
   },
   {
     id: 'running-negro-morado', brand: 'NIKE', name: 'RUNNING NEGRO MORADO', price: 529, was: 589,
-    img: '/img/catalogo/running-negro-morado.webp', tilt: 8, tone: ['#3b2fa0', '#120d33'],
+    img: `${import.meta.env.BASE_URL}img/catalogo/running-negro-morado.webp`, tilt: 8, tone: ['#3b2fa0', '#120d33'],
     laces: [['Negro', '#151515'], ['Lila', '#a78bfa'], ['Blanco', '#f4f4f4']], gender: 'mujer',
   },
   {
     id: 'airmax-azul-verde', brand: 'NIKE', name: 'AIR MAX AZUL VERDE', price: 689, was: null,
-    img: '/img/catalogo/airmax-azul-verde.webp', tilt: -8, tone: ['#1f4fc4', '#0a1640'],
+    img: `${import.meta.env.BASE_URL}img/catalogo/airmax-azul-verde.webp`, tilt: -8, tone: ['#1f4fc4', '#0a1640'],
     laces: [['Negro', '#151515'], ['Verde', '#6ee7a0'], ['Azul', '#2563eb']], gender: 'hombre',
   },
   {
     id: 'training-rojo', brand: 'NIKE', name: 'TRAINING ROJO', price: 459, was: 519,
-    img: '/img/catalogo/training-rojo.webp', tilt: 8, tone: ['#b3202a', '#3a070b'],
+    img: `${import.meta.env.BASE_URL}img/catalogo/training-rojo.webp`, tilt: 8, tone: ['#b3202a', '#3a070b'],
     laces: [['Rojo', '#e0262f'], ['Blanco', '#f4f4f4'], ['Gris', '#9ca3af']], gender: 'mujer',
   },
 ]

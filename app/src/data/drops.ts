@@ -50,7 +50,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#3f6118', bg2: '#1a2c0b', bg3: '#0b0b0b', accent: '#c6ff00', accentInk: '#0b0b0b',
       ink: '#f4f7ec', inkDim: 'rgba(244,247,236,.62)', word: '#86b52a', glass: 'rgba(255,255,255,.06)', line: 'rgba(255,255,255,.13)', chip: 'rgba(255,255,255,.05)', light: false },
     laces: [['Lima', '#c6ff00'], ['Negro', '#151515'], ['Blanco', '#f4f4f4']],
-    img: '/img/shoe-volt.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-volt.webp`,
   },
   {
     id: 'ember', word: 'EMBER', brand: 'NIKE', name: ['JA', '4'], tilt: 8,
@@ -59,7 +59,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#a9400f', bg2: '#7a1f0a', bg3: '#3a0d05', accent: '#ffb000', accentInk: '#1d0a00',
       ink: '#fff6ec', inkDim: 'rgba(255,240,225,.66)', word: '#e0702a', glass: 'rgba(255,255,255,.07)', line: 'rgba(255,255,255,.14)', chip: 'rgba(0,0,0,.14)', light: false },
     laces: [['Rojo', '#d4231c'], ['Ámbar', '#ffb000'], ['Negro', '#151515']],
-    img: '/img/shoe-ember.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-ember.webp`,
   },
   {
     id: 'glacier', word: 'GLACIER', brand: 'NIKE', name: ['DUNK LOW', 'DENIM'], tilt: -8,
@@ -68,7 +68,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#f6f9fd', bg2: '#e3edf7', bg3: '#c9dcee', accent: '#2563eb', accentInk: '#ffffff',
       ink: '#0f1b2e', inkDim: 'rgba(15,27,46,.6)', word: '#a9c1db', glass: 'rgba(255,255,255,.55)', line: 'rgba(15,27,46,.10)', chip: 'rgba(255,255,255,.7)', light: true },
     laces: [['Blanco', '#ffffff'], ['Hielo', '#9cc4ee'], ['Azul', '#2563eb']],
-    img: '/img/shoe-glacier.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-glacier.webp`,
   },
   {
     id: 'sakura', word: 'SAKURA', brand: 'NIKE', name: ['AIR MAX', '1000'], tilt: 8,
@@ -77,7 +77,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#fde8ef', bg2: '#f9d7e3', bg3: '#f1b2c8', accent: '#e11d74', accentInk: '#ffffff',
       ink: '#3a0b22', inkDim: 'rgba(58,11,34,.62)', word: '#f08db1', glass: 'rgba(255,255,255,.5)', line: 'rgba(58,11,34,.10)', chip: 'rgba(255,255,255,.66)', light: true },
     laces: [['Rosa', '#f49ab9'], ['Crema', '#fbf1e6'], ['Fucsia', '#e11d74']],
-    img: '/img/shoe-sakura.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-sakura.webp`,
   },
   {
     id: 'dusk', word: 'DUSK', brand: 'NIKE', name: ['ZOOMX', 'INVINCIBLE 3'], tilt: 8,
@@ -86,7 +86,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#5a32c2', bg2: '#3b1e8f', bg3: '#1e0f52', accent: '#a78bfa', accentInk: '#160a3a',
       ink: '#f3efff', inkDim: 'rgba(236,230,255,.64)', word: '#7a5be0', glass: 'rgba(255,255,255,.07)', line: 'rgba(255,255,255,.14)', chip: 'rgba(0,0,0,.12)', light: false },
     laces: [['Lila', '#a78bfa'], ['Gris', '#9ca3af'], ['Negro', '#151515']],
-    img: '/img/shoe-dusk.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-dusk.webp`,
   },
   {
     id: 'onyx', word: 'ONYX', brand: 'NIKE', name: ['AIR MAX', 'EXCEE'], tilt: 8,
@@ -95,7 +95,7 @@ export const DROPS: Drop[] = [
     theme: { bg1: '#3a2c10', bg2: '#1c170d', bg3: '#0d0d0d', accent: '#d4a017', accentInk: '#141005',
       ink: '#f7f1e3', inkDim: 'rgba(247,241,227,.6)', word: '#957424', glass: 'rgba(255,255,255,.05)', line: 'rgba(255,255,255,.12)', chip: 'rgba(255,255,255,.04)', light: false },
     laces: [['Negro', '#151515'], ['Oro', '#d4a017'], ['Hueso', '#efe6d2']],
-    img: '/img/shoe-onyx.webp',
+    img: `${import.meta.env.BASE_URL}img/shoe-onyx.webp`,
   },
 ]
 
